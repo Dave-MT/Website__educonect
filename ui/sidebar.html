@@ -1,0 +1,80 @@
+<!-- Sidebar Navigation -->
+<div class="sidebar">
+  <!-- Student Links -->
+  <div class="student-links" data-role="student">
+    <h3>Student Menu</h3>
+    <ul>
+      <li><a href="Student_assignment.php">Assignments</a></li>
+      <li><a href="check_grades.php">Check Grades</a></li>
+      <li><a href="student_discussions.php">Discussions</a></li>
+      <li><a href="student_resource.php">Resources</a></li>
+      <li><a href="#" onclick="logout()">Logout</a></li>
+    </ul>
+  </div>
+
+  <!-- Teacher Links -->
+  <div class="teacher-links" data-role="teacher">
+    <h3>Teacher Menu</h3>
+    <ul>
+      <li><a href="teacher_assignment.php">Assignments</a></li>
+      <li><a href="discussions_classes.php">Discussions</a></li>
+      <li><a href="teacher_resource.php">Resources</a></li>
+      <li><a href="#" onclick="logout()">Logout</a></li>
+    </ul>
+  </div>
+
+  <!-- Admin Links -->
+  <div class="admin-links" data-role="administrator">
+    <h3>Admin Menu</h3>
+    <ul>
+      <li><a href="administrator_user.php">Users</a></li>
+      <li><a href="administrator_class.php">Classes</a></li>
+      <li><a href="#" onclick="logout()">Logout</a></li>
+    </ul>
+  </div>
+</div>
+
+<style>
+.sidebar {
+  width: 250px;
+  background: #f4f4f4;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.sidebar h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 10px 0;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #555;
+  display: block;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.sidebar ul li a:hover {
+  background: #ddd;
+}
+
+/* Hide all role sections by default */
+[data-role] {
+  display: none;
+}
+
+/* Show only the active role */
+[data-role].active {
+  display: block;
+}
+</style>

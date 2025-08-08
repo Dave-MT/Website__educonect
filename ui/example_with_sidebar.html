@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Example Page with Sidebar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Include sidebar -->
+  <div id="sidebar-container">
+    <!--#include virtual="sidebar.html" -->
+  </div>
+
+  <main>
+    <h1>Welcome to EduConnect</h1>
+    <p>Main page content goes here</p>
+  </main>
+
+  <script>
+    // Activate student role
+    document.querySelector('[data-role="student"]').classList.add('active');
+  </script>
+</body>
+</html>
